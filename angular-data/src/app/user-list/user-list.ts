@@ -1,14 +1,12 @@
 import { Component } from '@angular/core';
+import { UserItem } from '../user-item/user-item'; // <-- Usa ../ invece di ./
 
 @Component({
-  imports: [],
   selector: 'app-user-list',
-  styleUrl: './user-list.css',
+  imports: [UserItem],
   templateUrl: './user-list.html',
+  styleUrl: './user-list.css'
 })
 export class UserList {
-  names: string[];  // il nostro vettore di stringhe
-  constructor() {
-    this.names = ['Ari', 'Carlos', 'Felipe', 'Nate']; // lo riempiamo
-  }
+  names: string[] = ['Ari', 'Carlos', 'Felipe', 'Nate'];
 }
