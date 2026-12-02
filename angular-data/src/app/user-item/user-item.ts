@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   imports: [],
@@ -7,9 +7,6 @@ import { Component } from '@angular/core';
   templateUrl: './user-item.html',
 })
 export class UserItem {
-  name: string;          // <-- la proprietà name
-  constructor() {
-    this.name = 'Felipe';
-    console.log('creato', this.name); // la imposta nel costruttore
-  }
+  @Input() name = ''; // <-- riceve il valore dal padre
+  // il costruttore con 'Felipe' non serve più: cancellalo
 }
