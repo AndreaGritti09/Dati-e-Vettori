@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   styleUrl: './intestazione.css',
   templateUrl: './intestazione.html',
 })
-export class Intestazione {}
+export class Intestazione {
+  nomeFestival: string = 'Galvani Music Fest';
+  edizione: number = 2027;
+}
