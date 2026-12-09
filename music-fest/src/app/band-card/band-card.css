@@ -1,0 +1,17 @@
+.card {
+  width: 150px;
+  padding: 12px;
+  border: 2px solid #ff4f8b;
+  border-radius: 10px;
+  background: white;
+  text-align: center;
+}
+
+.card b {
+  display: block;
+}
+
+/* Bonus +0,5 */
+.card:hover {
+  background: #ffe3ee;
+}

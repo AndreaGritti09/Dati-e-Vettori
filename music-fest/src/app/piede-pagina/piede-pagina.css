@@ -1,0 +1,14 @@
+footer {
+  background: #1d1b4c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
