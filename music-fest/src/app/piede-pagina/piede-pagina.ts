@@ -8,5 +8,5 @@ import { Component } from '@angular/core';
 })
 export class PiedePagina {
   luogo: string = 'Cortile della Scuola'
-  
+  sponsor: string[] = ['Pizzeria da Gino', 'Cartoleria Galvani', 'Bar Ricreazione'];
 }

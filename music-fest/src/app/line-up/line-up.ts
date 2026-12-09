@@ -7,4 +7,11 @@ import { BandCard } from '../band-card/band-card';
   styleUrl: './line-up.css',
   templateUrl: './line-up.html',
 })
-export class LineUp {}
+export class LineUp {
+  band: string[] = [
+    'Boh',
+    'Senza Nome',
+    'Quelli Che Sanno Suonare',
+    'I Bhai <3'
+  ]
+}
